@@ -1,4 +1,4 @@
-# Go 实战: 使用 Wails v2.15 构建轻量级的桌面应用 - 仿微信登录界面
+# Go 实战: 使用 Wails v2.17 构建轻量级的桌面应用 - 仿微信登录界面
 
 ![Go 桌面应用实战](./screenshot.jpg)
 
@@ -50,8 +50,8 @@ Wails v2 主要优势:
 
 | Component | Version |
 |:----------|:--------|
-| Go        | 1.25.0  |
-| Wails     | v2.15.0 |
+| Go        | 1.26.0  |
+| Wails     | v2.17.4 |
 | Node.js   | 22.22.2 |
 | npm       | 10.9.7  |
 
@@ -60,7 +60,7 @@ Wails v2 主要优势:
 请先安装 Go 和 [Node.js](https://nodejs.org/en "Node.js")，再安装 Wails。
 
 ```bash
-go install github.com/wailsapp/wails/v2/cmd/wails@v2.15.0
+go install github.com/wailsapp/wails/v2/cmd/wails@v2.17.4
 ```
 
 确保 Go 的可执行文件安装目录位于 `PATH` 中，验证安装结果:
@@ -139,7 +139,7 @@ To develop in the browser and call your bound Go methods from Javascript, naviga
 前端开发服务器使用 Vite。前端组件修改可触发热更新，以下为日志示例。Go 代码由 Wails 的开发流程重新构建。
 
 ```plain
-1:42:21 PM [vite] hmr update /src/App.tsx
+1:42:21 PM [vite] (client) hmr update /src/App.tsx
 ```
 
 ### 修改代码
